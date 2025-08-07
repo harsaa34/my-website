@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HarshiBot – Portfolio Chat</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef3f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .chat-container {
+      width: 360px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    .chat-box {
+      height: 300px;
+      overflow-y: auto;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      padding: 10px;
+      border-radius: 8px;
+      background: #fafafa;
+    }
+
+    .bot-message, .user-message {
+      margin: 6px 0;
+      padding: 10px 14px;
+      border-radius: 10px;
+      max-width: 80%;
+      word-wrap: break-word;
+    }
+
+    .bot-message {
+      background-color: #d1ecf1;
+    }
+
+    .user-message {
+      background-color: #d4edda;
+      text-align: right;
+      margin-left: auto;
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 10px;
+      font-size: 14px;
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease-in-out;
+    }
+
+    .btn:hover {
+      background-color: #357ab8;
+    }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message">👋 Hi! I'm HarshiBot. Click a question below to know more about Harshini!</div>
+    </div>
+
+    <div class="button-group">
+      <button class="btn" onclick="respond('fav')">What is Harshini's favorite project?</button>
+      <button class="btn" onclick="respond('best')">Which is Harshini's best project?</button>
+      <button class="btn" onclick="respond('about')">Tell me about Harshini</button>
+      <button class="btn" onclick="respond('frproject')">what is her front end project?</button>
+    </div>
+  </div>
+
+  <script>
+    function respond(type) {
+      const chatBox = document.getElementById("chat-box");
+      let userText = "";
+      let botReply = "";
+
+      if (type === 'fav') {
+        userText = "What is Harshini's favorite project?";
+        botReply = "🌟 Harshini's favorite project is the AI-powered News App — stylish, fast, and informative!";
+      } else if (type === 'best') {
+        userText = "Which is Harshini's best project?";
+        botReply = "🔥 Her best project is the Cryptocurrency Dashboard built with React.js and Redux — packed with real-time data and a beautiful UI.";
+      } else if (type === 'about') {
+        userText = "Tell me about Harshini";
+        botReply = "💁‍♀️ Harshini is a creative and driven front-end developer who turns ideas into engaging digital experiences.";
+      }
+      else if (type === 'frproject') {
+        userText = "What is her front end project?";
+        botReply = "💻 Her front-end project is a sleek and responsive Portfolio Website, showcasing her skills and projects beautifully.";
+      }
+
+      const userMsg = document.createElement("div");
+      userMsg.className = "user-message";
+      userMsg.innerText = userText;
+      chatBox.appendChild(userMsg);
+
+      const botMsg = document.createElement("div");
+      botMsg.className = "bot-message";
+      botMsg.innerText = botReply;
+      chatBox.appendChild(botMsg);
+
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+  </script>
+</body>
+</html>

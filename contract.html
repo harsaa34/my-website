@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">harsha.</div>
+            <ul>
+                <li><a href="/index.html#services">SERVICES</a></li>
+                <li><a href="/index.html#work">WORK</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/index.html#home">HOME</a></li>
+                <li><a href="/contract.html" class="button">LET'S TALK</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact-section">
+            <div class="contact-form-container">
+                <p class="contact-title">CONTACT US</p>
+                <h1>Let's get in touch</h1>
+                <form id="contact-form" name="name">
+                    <div class="input-group" id="name-group">
+                        <input type="text" placeholder="Name" name="name">
+                    </div>
+                    <div class="input-group" id="email-group">
+                        <input type="email" placeholder="Email" name="email">
+                    </div>
+                    <div class="input-group" id="message-group">
+                        <textarea placeholder="Message" name="message"></textarea>
+                    </div>
+                    <button type="submit" id="send-message-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="social-links-container">
+            <div class="social-link">
+                <img src="/instagram.webp" alt="Instagram">
+                <span>INSTAGRAM</span>
+                <span class="arrow">→</span>
+            </div>
+            <div class="social-link">
+                <img src="/twi.webp" alt="Twitter">
+                <span>TWITTER</span>
+                <span class="arrow">→</span>
+            </div>
+            <div class="social-link">
+                <img src="/linkedin.png" alt="linkedin">
+                <span>LinkedIn</span>
+                <span class="arrow">→</span>
+            </div>
+            <div class="social-link">
+                <img src="/youtube.png" alt="Facebook">
+                <span>YOU TUBE</span>
+                <span class="arrow">→</span>
+            </div>
+           
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+<style>body {
+    font-family: sans-serif; /* Use a suitable font */
+    background-color: #1a1a1a; /* Dark background */
+    color: #e0e0e0; /* Light text color */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1a1a1a;
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #a0a0a0;
+}
+
+nav ul li a.button {
+    background-color: #b09060; /* Button color */
+    color: #1a1a1a;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a.button:hover {
+    background-color: #d0b080;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Adjust as needed */
+    padding: 50px;
+    min-height: 600px; /* Adjust height */
+}
+
+.contact-form-container {
+    background-color: #2a2a2a; /* Form background */
+    padding: 40px;
+    border-radius: 10px;
+    width: 500px; /* Adjust width */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden; /* For animation */
+}
+
+.contact-title {
+    color: #a0a0a0;
+    font-size: 14px;
+    margin-bottom: 10px;
+    opacity: 0; /* Initially hidden for animation */
+    transform: translateY(20px); /* Start slightly below */
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.contact-form-container h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    opacity: 0; /* Initially hidden for animation */
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    opacity: 0; /* Initially hidden for animation */
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #3a3a3a;
+    border: none;
+    border-radius: 5px;
+    color: #f0f0f0;
+    font-size: 16px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #707070;
+}
+
+.input-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+button[type="submit"] {
+    background-color: #b09060;
+    color: #1a1a1a;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    opacity: 0; /* Initially hidden for animation */
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+button[type="submit"]:hover {
+    background-color: #d0b080;
+}
+
+/* Animation classes (added by JavaScript) */
+.animate-in {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+.social-links-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.social-link:hover {
+    color: #b09060;
+}
+
+.social-link img {
+    width: 45px; /* Adjust icon size */
+    height: 30px;
+}
+
+.social-link .arrow {
+    font-size: 20px;
+}</style>
+<script>document.addEventListener('DOMContentLoaded', () => {
+    const contactTitle = document.querySelector('.contact-title');
+    const mainHeading = document.querySelector('.contact-form-container h1');
+    const nameGroup = document.getElementById('name-group');
+    const emailGroup = document.getElementById('email-group');
+    const messageGroup = document.getElementById('message-group');
+    const sendMessageButton = document.getElementById('send-message-button');
+
+    // Function to add the animation class after a delay
+    const animateElement = (element, delay) => {
+        setTimeout(() => {
+            element.classList.add('animate-in');
+        }, delay);
+    };
+
+    // Staggered animation
+    animateElement(contactTitle, 500); 
+    animateElement(mainHeading, 700);  
+    animateElement(nameGroup, 1000);   
+    animateElement(emailGroup, 1300); 
+    animateElement(messageGroup, 1600);
+    animateElement(sendMessageButton, 1900); 
+});
+  (function() {
+    emailjs.init("V4jgcvsJv90tawCfh"); // 🔑 Replace with your EmailJS Public Key
+  })();
+
+  document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    emailjs.sendForm("service_7xg8qxc", "template_2mmtsxj", this)
+      .then(function() {
+        alert("Message sent successfully!");
+      }, function(error) {
+        console.log("FAILED...", error);
+        alert("Something went wrong. Try again.");
+      });
+  });
+
+</script>
+</html>

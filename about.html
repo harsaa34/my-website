@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Hero</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">harsha.</div>
+    <nav>
+      <ul class="nav-links">
+       
+        <a href="/index.html#home">HOME</a>
+        <a href="/index.html#work">WORK</a>
+        <a href="/about.html">ABOUT</a>
+        <a href="/index.html#services">SERVICES</a>
+        
+        <li><a class="btn" href="/contract.html">Let's Talk</a>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-image">
+      <img src="/Untitled design.png" alt="Profile">
+    </div>
+    <div class="hero-text">
+      <h1>SK<br><span>Harshini</span></h1>
+      <p>Delivering Premium Web Design and Development Services to Boost Your Online Presence.</p>
+      <a href="#about" class="scroll-btn">↓ About Me</a>
+    </div>
+  </section>
+  <section id="about" class="about-section">
+    <h2>About Me</h2>
+    <p>Hi, I’m Harshi — a passionate web developer who’s fascinated by how websites work behind the scenes. I love designing and building modern, creative, and unique web experiences that feel alive.
+
+I’m especially excited about the future of web development combined with AI — like integrating smart chatbots or voice-based assistants. I haven’t built them yet, but I’m eager to learn and create such experiences one day.
+
+I actively participate in various coding competitions and tech events, which constantly push me to grow and improve.
+
+My goal is to become a professional web developer and keep exploring new ways to build engaging, interactive websites that make a real impact.</p>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>
+  <style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0e0d0c;
+  color: #e8d8c3;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #0e0d0c;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e8d8c3;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e8d8c3;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d4b88a;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: 1px solid #e8d8c3;
+  background-color: transparent;
+  border-radius: 5px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 100px 60px 40px;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius:50%;
+  filter: brightness(0.8);
+}
+
+.hero-text {
+  max-width: 600px;
+  text-align: left;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  font-family: 'Georgia', serif;
+}
+
+.hero-text span {
+  font-style: italic;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin: 20px 0;
+  color: #a8967b;
+}
+
+.scroll-btn {
+  text-decoration: none;
+  color: #e8d8c3;
+  border: 1px solid #e8d8c3;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-top: 20px;
+  
+
+  background: transparent;
+ 
+  cursor: pointer;
+}
+.about-section {
+  padding: 100px 20px;
+  background-color: #1a1a1a;
+  color: #fcecd7;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.about-section p {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  padding: 0 10px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+</style>
+</body>
+</html>
